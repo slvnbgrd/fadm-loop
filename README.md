@@ -1,4 +1,4 @@
-# FADM Loop
+![FADM Loop](icon-src/fadm-loop-banner.png)
 
 *Get samples guaranteed to bring surprise, annoyance, disappointment and occasionally astonishment.*
 

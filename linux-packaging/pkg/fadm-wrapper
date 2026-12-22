@@ -1,0 +1,3 @@
+#!/bin/sh
+# Launcher for the FADM Loop Linux desktop app (bundle in /opt/fadm).
+exec /opt/fadm/fadm "$@"

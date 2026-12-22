@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=FADM Loop
+GenericName=Slowed-down radio loops
+Comment=Turn live web radio into slowed-down beat loops
+Exec=fadm
+Icon=fadm
+Terminal=false
+Categories=AudioVideo;Audio;
+Keywords=radio;loop;sample;slowed;rubberband;
+StartupNotify=true
+StartupWMClass=org.fadm.fadm

@@ -1,0 +1,54 @@
+# Build outputs
+build/
+**/build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/ephemeral/
+**/.gradle/
+**/.cxx/
+**/GeneratedPluginRegistrant.java
+
+# Packages and binaries
+*.apk
+*.aab
+*.deb
+*.idsig
+
+# Signing material — never commit
+*.jks
+*.keystore
+key.properties
+**/key.properties
+
+# Local SDK paths
+local.properties
+**/local.properties
+env.sh
+
+# Native cross-compile outputs
+native/work/
+native/prefix/
+native/jniLibs/
+
+# Linux packaging chroots
+linux-packaging/roots/
+
+# IDE / OS
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+*.swp
+__pycache__/
+*.pyc
+
+# Logs and screenshots from local runs
+*.log
+logs/
+screenshots*/

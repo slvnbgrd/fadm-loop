@@ -2,7 +2,8 @@
 
 *Get samples guaranteed to bring surprise, annoyance, disappointment and occasionally astonishment.*
 
-FADM Loop turns live web radios, local audio files or microphone recordings into slowed-down beat loops (WAV, 44.1 kHz, 16-bit) on Android.
+FADM Loop turns live web radios, local audio files or microphone/line-in recordings into slowed-down beat loops (WAV, 44.1 kHz, 16-bit). The loop-detection design is so simple that it can generate quite surprising loops. Randomness is everywhere, from the length of the loops to the slowdown ratio, even in the choice of the web radios.
+A tool for inspiration or just a gadget to play with when you're bored.
 
 I wrote the original bash script (`original-script/fadm.sh`); the Android version is 100% AI-generated.
 
